@@ -2,7 +2,7 @@
   "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
   "UUID": "com.diy.chatkeys",
   "Name": "Slack Keys",
-  "Version": "1.0.0.0",
+  "Version": "1.0.1.0",
   "Author": "cherry-terry",
   "Description": "Slack direct messages, status and notification pause on keys and dials. Not created by, affiliated with, or supported by Slack Technologies, LLC. Beta for Elgato Stream Deck.",
   "URL": "https://deck.k10pixel.com/?app=slack-keys",

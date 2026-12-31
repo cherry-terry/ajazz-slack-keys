@@ -124,7 +124,7 @@
   "Category": "Slack Keys",
   "CodePathWin": "plugin/index.js",
   "Description": "Slack direct messages, status and notification pause on keys and knobs. Not created by, affiliated with, or supported by Slack Technologies, LLC",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "URL": "https://github.com/cherry-terry/ajazz-slack-keys",
   "OS": [
     {

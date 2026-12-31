@@ -1,7 +1,7 @@
 {
   "UUID": "com.ulanzi.ulanzistudio.diychatkeys",
   "Name": "Slack Keys",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Author": "cherry-terry",
   "Description": "Slack direct messages, status and notification pause on keys and dials. Not created by, affiliated with, or supported by Slack Technologies, LLC. Beta for Ulanzi decks.",
   "Icon": "static/plugin.png",

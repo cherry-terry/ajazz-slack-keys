@@ -40,9 +40,9 @@ Works with Ajazz AKP03E and Stream Dock. There are also versions for [Elgato Str
 
 | Device | Download | Status |
 |---|---|---|
-| Ajazz AKP03E | [SlackKeys-v1.0.0.zip](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/SlackKeys-v1.0.0.zip) | ✅ Tested |
-| Other Ajazz, MiraBox and VSDinside devices with the Stream Dock app | [SlackKeys-v1.0.0.zip](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/SlackKeys-v1.0.0.zip) | 🟡 Should work, not tested |
-| Fifine AmpliGame D6 with the fifine Control Deck app | [SlackKeys-v1.0.0.zip](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/SlackKeys-v1.0.0.zip) | 🟡 Should work, not tested |
+| Ajazz AKP03E | [SlackKeys-v1.0.1.zip](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/SlackKeys-v1.0.1.zip) | ✅ Tested |
+| Other Ajazz, MiraBox and VSDinside devices with the Stream Dock app | [SlackKeys-v1.0.1.zip](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/SlackKeys-v1.0.1.zip) | 🟡 Should work, not tested |
+| Fifine AmpliGame D6 with the fifine Control Deck app | [SlackKeys-v1.0.1.zip](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/SlackKeys-v1.0.1.zip) | 🟡 Should work, not tested |
 | Elgato Stream Deck, Stream Deck + with its touch strip | [com.diy.chatkeys.streamDeckPlugin](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/com.diy.chatkeys.streamDeckPlugin) | 🧪 Beta, not tested on a device |
 | Ulanzi D200, D200H, D200X, Dial | [SlackKeys-Ulanzi-beta.zip](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/SlackKeys-Ulanzi-beta.zip) | 🧪 Beta, not tested on a device |
 
