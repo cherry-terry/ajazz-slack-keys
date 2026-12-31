@@ -1,0 +1,23 @@
+// [character, Slack short name, text, minutes until it clears: 0 never, -1 end of the day]. The settings window has the same list.
+module.exports = [
+    ["🗓️","spiral_calendar_pad","In a meeting",60],
+    ["🚌","bus","Commuting",30],
+    ["🤒","face_with_thermometer","Out sick",-1],
+    ["🌴","palm_tree","Vacationing",0],
+    ["🏡","house_with_garden","Working remotely",-1],
+    ["🎧","headphones","Focus time",60],
+    ["📞","telephone_receiver","On a call",30],
+    ["🍽️","knife_fork_plate","Lunch",60],
+    ["☕","coffee","Short break",30],
+    ["💻","computer","Coding",240],
+    ["📝","memo","Writing",60],
+    ["🎯","dart","On a deadline",240],
+    ["🚨","rotating_light","Incident",60],
+    ["🚗","car","Driving",30],
+    ["✈️","airplane","Travelling",-1],
+    ["🏥","hospital","Doctor visit",60],
+    ["🏃","runner","Workout",60],
+    ["🎂","birthday","Day off",-1],
+    ["👀","eyes","Reviewing",60],
+    ["😴","sleeping","Offline",0],
+];

@@ -1,0 +1,141 @@
+{
+  "Actions": [
+    {
+      "Name": "DMs",
+      "UUID": "com.diy.chatkeys.dms",
+      "Icon": "static/dms.png",
+      "Tooltip": "Unread direct messages, and channels you choose. Tap: open, hold: refresh",
+      "States": [
+        {
+          "Image": "static/dms.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Person",
+      "UUID": "com.diy.chatkeys.person",
+      "Icon": "static/person.png",
+      "Tooltip": "One person: online or away, unread messages. Tap: open the chat, hold: refresh",
+      "States": [
+        {
+          "Image": "static/person.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Status",
+      "UUID": "com.diy.chatkeys.status",
+      "Icon": "static/status.png",
+      "Tooltip": "Tap: set this status, tap again: clear it. Hold: refresh",
+      "States": [
+        {
+          "Image": "static/status.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Snooze",
+      "UUID": "com.diy.chatkeys.snooze",
+      "Icon": "static/snooze.png",
+      "Tooltip": "Pause notifications. Knob: turn to choose the time, press to pause or resume. Key: tap to start, hold for the next time, tap to pause",
+      "States": [
+        {
+          "Image": "static/snooze.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad",
+        "Knob"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Open channel",
+      "UUID": "com.diy.chatkeys.channel",
+      "Icon": "static/channel.png",
+      "Tooltip": "New messages in a channel. Tap: open it, hold: refresh",
+      "States": [
+        {
+          "Image": "static/channel.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "App",
+      "UUID": "com.diy.chatkeys.app",
+      "Icon": "static/app.png",
+      "Tooltip": "Tap: open the chat of a Slack app, or your own link",
+      "States": [
+        {
+          "Image": "static/app.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    }
+  ],
+  "SDKVersion": 3,
+  "Author": "cherry-terry",
+  "Name": "Slack Keys",
+  "Icon": "static/plugin.png",
+  "CategoryIcon": "static/plugin.png",
+  "Category": "Slack Keys",
+  "CodePathWin": "plugin/index.js",
+  "Description": "Slack direct messages, status and notification pause on keys and knobs. Not created by, affiliated with, or supported by Slack Technologies, LLC",
+  "Version": "1.0.0",
+  "URL": "https://github.com/cherry-terry/ajazz-slack-keys",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "3.10.188.226"
+  },
+  "Nodejs": {
+    "Version": "20"
+  }
+}

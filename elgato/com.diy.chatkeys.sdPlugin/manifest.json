@@ -1,0 +1,152 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.diy.chatkeys",
+  "Name": "Slack Keys",
+  "Version": "1.0.0.0",
+  "Author": "cherry-terry",
+  "Description": "Slack direct messages, status and notification pause on keys and dials. Not created by, affiliated with, or supported by Slack Technologies, LLC. Beta for Elgato Stream Deck.",
+  "URL": "https://deck.k10pixel.com/?app=slack-keys",
+  "Icon": "static/plugin",
+  "Category": "Slack Keys",
+  "CategoryIcon": "static/category",
+  "CodePath": "plugin/index.js",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "Nodejs": {
+    "Version": "24"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "DMs",
+      "UUID": "com.diy.chatkeys.dms",
+      "Icon": "static/list-dms",
+      "Tooltip": "Unread direct messages, and channels you choose. Tap: open, hold: refresh",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-dms",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Person",
+      "UUID": "com.diy.chatkeys.person",
+      "Icon": "static/list-person",
+      "Tooltip": "One person: online or away, unread messages. Tap: open the chat, hold: refresh",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-person",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Status",
+      "UUID": "com.diy.chatkeys.status",
+      "Icon": "static/list-status",
+      "Tooltip": "Tap: set this status, tap again: clear it. Hold: refresh",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-status",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Snooze",
+      "UUID": "com.diy.chatkeys.snooze",
+      "Icon": "static/list-snooze",
+      "Tooltip": "Pause notifications. Dial: turn to choose the time, press to pause or resume. Key: tap to start, hold for the next time, tap to pause",
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-snooze",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Choose the time",
+          "Push": "Pause or resume",
+          "Touch": "Pause or resume"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-snooze",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Open channel",
+      "UUID": "com.diy.chatkeys.channel",
+      "Icon": "static/list-channel",
+      "Tooltip": "New messages in a channel. Tap: open it, hold: refresh",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-channel",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "App",
+      "UUID": "com.diy.chatkeys.app",
+      "Icon": "static/list-app",
+      "Tooltip": "Tap: open the chat of a Slack app, or your own link",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-app",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    }
+  ]
+}

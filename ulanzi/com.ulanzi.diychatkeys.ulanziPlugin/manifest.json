@@ -1,0 +1,144 @@
+{
+  "UUID": "com.ulanzi.ulanzistudio.diychatkeys",
+  "Name": "Slack Keys",
+  "Version": "1.0.0",
+  "Author": "cherry-terry",
+  "Description": "Slack direct messages, status and notification pause on keys and dials. Not created by, affiliated with, or supported by Slack Technologies, LLC. Beta for Ulanzi decks.",
+  "Icon": "static/plugin.png",
+  "Category": "Slack Keys",
+  "CategoryIcon": "static/plugin.png",
+  "CodePath": "plugin/index.js",
+  "Type": "JavaScript",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "DMs",
+      "UUID": "com.ulanzi.ulanzistudio.diychatkeys.dms",
+      "Icon": "static/dms.png",
+      "Tooltip": "Unread direct messages, and channels you choose. Tap: open, hold: refresh",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "DMs",
+          "Image": "static/dms.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Person",
+      "UUID": "com.ulanzi.ulanzistudio.diychatkeys.person",
+      "Icon": "static/person.png",
+      "Tooltip": "One person: online or away, unread messages. Tap: open the chat, hold: refresh",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Person",
+          "Image": "static/person.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Status",
+      "UUID": "com.ulanzi.ulanzistudio.diychatkeys.status",
+      "Icon": "static/status.png",
+      "Tooltip": "Tap: set this status, tap again: clear it. Hold: refresh",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Status",
+          "Image": "static/status.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Snooze",
+      "UUID": "com.ulanzi.ulanzistudio.diychatkeys.snooze",
+      "Icon": "static/snooze.png",
+      "Tooltip": "Pause notifications. Dial: turn to choose the time, press to pause or resume. Key: tap to start, hold for the next time, tap to pause",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Snooze",
+          "Image": "static/snooze.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "Devices": [],
+      "Encoder": {
+        "layout": "$UA1"
+      }
+    },
+    {
+      "Name": "Open channel",
+      "UUID": "com.ulanzi.ulanzistudio.diychatkeys.channel",
+      "Icon": "static/channel.png",
+      "Tooltip": "New messages in a channel. Tap: open it, hold: refresh",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Open channel",
+          "Image": "static/channel.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "App",
+      "UUID": "com.ulanzi.ulanzistudio.diychatkeys.app",
+      "Icon": "static/app.png",
+      "Tooltip": "Tap: open the chat of a Slack app, or your own link",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "App",
+          "Image": "static/app.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    }
+  ]
+}
