@@ -151,7 +151,19 @@ Windows 10 or 11, and Stream Dock 3.10 or newer, Stream Deck 7.1 or newer, or Ul
 
 ## 🌐 More plugins
 
-Try this plugin in the browser and see the others at [deck.k10pixel.com](https://deck.k10pixel.com/).
+More free, open-source plugins for the same devices:
+
+| Plugin | What it does |
+|---|---|
+| 📈 [**Metrics**](https://github.com/cherry-terry/ajazz-system-metrics) | CPU, RAM, GPU, disk, network, battery and FPS, live on your keys |
+| 🎧 [**Audio Profiles**](https://github.com/cherry-terry/ajazz-audio-profiles) | Switch speakers, headphones and microphones, mix programs, push to talk |
+| 🎥 [**OBS Deck**](https://github.com/cherry-terry/obs-deck-v1.0.0) | Control OBS Studio: scenes, recording, streaming and sound |
+| 🎺 [**Soundboard**](https://github.com/cherry-terry/ajazz-soundboard) | Play short sounds into your microphone while you talk |
+| 🍅 [**Pomodoro**](https://github.com/cherry-terry/ajazz-pomodoro) | Focus timer: work, take a break, repeat |
+| 🚛 [**ETS2 Dash**](https://github.com/cherry-terry/ajazz-ets2-dash) | Live telemetry and truck controls for Euro Truck Simulator 2 and American Truck Simulator |
+| 🎵 [**Now Playing**](https://github.com/cherry-terry/ajazz-now-playing) | Control your music player: cover, track, volume and VU meter |
+
+Try them in the browser at [deck.k10pixel.com](https://deck.k10pixel.com/).
 
 Something does not work, or you have an idea? [Write to me on GitHub](https://github.com/cherry-terry/ajazz-slack-keys/issues/new): name your device, the plugin version and what happened. Do not post your token.
 
