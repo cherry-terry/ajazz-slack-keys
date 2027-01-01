@@ -4,7 +4,7 @@
   "Name": "Slack Keys",
   "Version": "1.0.1.0",
   "Author": "cherry-terry",
-  "Description": "Slack direct messages, status and notification pause on keys and dials. Not created by, affiliated with, or supported by Slack Technologies, LLC. Beta for Elgato Stream Deck.",
+  "Description": "Slack direct messages, status and notification pause on keys and dials. Not created by, affiliated with, or supported by Slack Technologies, LLC.",
   "URL": "https://deck.k10pixel.com/?app=slack-keys",
   "Icon": "static/plugin",
   "Category": "Slack Keys",

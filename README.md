@@ -6,7 +6,7 @@
 
 **Unread Slack messages, people, channels, your status and a notification pause on Stream Dock keys and knobs**
 
-Works with Ajazz AKP03E and Stream Dock. There are also versions for [Elgato Stream Deck](elgato) and [Ulanzi decks](ulanzi), both in beta.
+Works with Ajazz AKP03E and Stream Dock. There are also versions for [Elgato Stream Deck](elgato) and, in beta, for [Ulanzi decks](ulanzi).
 
 [![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest)
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=slack-keys)
@@ -16,7 +16,7 @@ Works with Ajazz AKP03E and Stream Dock. There are also versions for [Elgato Str
 ![Device](https://img.shields.io/badge/device-Ajazz_AKP03E_%7C_any_Stream_Dock-3ddc84)
 ![Platform](https://img.shields.io/badge/platform-Windows_10%2F11-0078d4)
 ![No admin](https://img.shields.io/badge/admin_rights-not_needed-3ddc84)
-[![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-beta-f3fe39)](elgato)
+[![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-supported-3ddc84)](elgato)
 [![Ulanzi](https://img.shields.io/badge/Ulanzi-beta-f3fe39)](ulanzi)
 ![License](https://img.shields.io/github/license/cherry-terry/ajazz-slack-keys)
 
@@ -43,7 +43,7 @@ Works with Ajazz AKP03E and Stream Dock. There are also versions for [Elgato Str
 | Ajazz AKP03E | [SlackKeys-v1.0.1.zip](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/SlackKeys-v1.0.1.zip) | ✅ Tested |
 | Other Ajazz, MiraBox and VSDinside devices with the Stream Dock app | [SlackKeys-v1.0.1.zip](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/SlackKeys-v1.0.1.zip) | 🟡 Should work, not tested |
 | Fifine AmpliGame D6 with the fifine Control Deck app | [SlackKeys-v1.0.1.zip](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/SlackKeys-v1.0.1.zip) | 🟡 Should work, not tested |
-| Elgato Stream Deck, Stream Deck + with its touch strip | [com.diy.chatkeys.streamDeckPlugin](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/com.diy.chatkeys.streamDeckPlugin) | 🧪 Beta, not tested on a device |
+| Elgato Stream Deck, Stream Deck + with its touch strip | [com.diy.chatkeys.streamDeckPlugin](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/com.diy.chatkeys.streamDeckPlugin) | ✅ Tested with Stream Deck Mobile |
 | Ulanzi D200, D200H, D200X, Dial | [SlackKeys-Ulanzi-beta.zip](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/SlackKeys-Ulanzi-beta.zip) | 🧪 Beta, not tested on a device |
 
 ### No knobs on your device?
@@ -63,7 +63,7 @@ Everything works. Only **Snooze** uses a knob, and it has a key too: tap to star
 3. Start Stream Dock.
 4. Drag actions from the **Slack Keys** category onto your keys and knobs, then [connect Slack](#-connect-slack).
 
-### Elgato Stream Deck (beta)
+### Elgato Stream Deck
 
 1. Download [com.diy.chatkeys.streamDeckPlugin](https://github.com/cherry-terry/ajazz-slack-keys/releases/latest/download/com.diy.chatkeys.streamDeckPlugin).
 2. Double-click the file and confirm the installation in the Stream Deck app.
@@ -81,7 +81,7 @@ Needs Windows and the Stream Deck app 7.1 or newer.
    `%APPDATA%\Ulanzi\UlanziDeck\Plugins\`
 4. Start Ulanzi Studio and drag actions from the **Slack Keys** category onto your keys or dials.
 
-Both beta versions were tested on simulated devices only. If something does not work, please [open an issue](https://github.com/cherry-terry/ajazz-slack-keys/issues/new).
+The Ulanzi version was tested on a simulated device only. If something does not work, please [open an issue](https://github.com/cherry-terry/ajazz-slack-keys/issues/new).
 
 ## 🔑 Connect Slack
 
